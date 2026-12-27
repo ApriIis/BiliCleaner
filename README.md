@@ -4,4 +4,4 @@
 
 安装 [Tampermonkey](https://www.tampermonkey.net/) 后，点击 [安装或更新 BiliCleaner](https://raw.githubusercontent.com/ApriIis/BiliCleaner/main/BiliCleaner.user.js)。
 
-旧版用户直接覆盖安装一次，之后由 Tampermonkey 定期检查更新。
+
